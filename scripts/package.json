@@ -5,6 +5,6 @@
     "scrape-avibase": "node src/scrape-avibase.js"
   },
   "dependencies": {
-    "puppeteer": "24.15.0"
+    "puppeteer": "25.19.0"
   }
 }
