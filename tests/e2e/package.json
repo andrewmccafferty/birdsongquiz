@@ -14,9 +14,9 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@aws-sdk/client-lambda": "3.943.0",
-    "@aws-sdk/client-s3": "3.954.0",
-    "@playwright/test": "^1.57.0",
+    "@aws-sdk/client-lambda": "^3.1183.0",
+    "@aws-sdk/client-s3": "^3.1183.0",
+    "@playwright/test": "1.65.2",
     "@types/node": "^24.10.1"
   }
 }
